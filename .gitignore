@@ -1,0 +1,13 @@
+/Library/
+/Temp/
+/Logs/
+/UserSettings/
+/Builds/
+/obj/
+.DS_Store
+*.csproj
+*.sln
+*.userprefs
+*.keystore
+*.jks
+/portal/dist/
