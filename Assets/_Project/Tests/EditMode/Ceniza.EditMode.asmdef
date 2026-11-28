@@ -1,0 +1,13 @@
+{
+  "name": "Ceniza.EditMode",
+  "references": [
+    "Ceniza.Domain",
+    "Ceniza.Data"
+  ],
+  "includePlatforms": [
+    "Editor"
+  ],
+  "optionalUnityReferences": [
+    "TestAssemblies"
+  ]
+}

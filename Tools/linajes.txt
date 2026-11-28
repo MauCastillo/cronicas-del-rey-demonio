@@ -1,0 +1,100 @@
+# tipo|secundario|silueta|tres nombres|oficio|herida|juramento
+2|13|ray|Nácar Votivo,Arca de Nácar,Catedral Sumergida|recoger cartas en los naufragios|las cartas llegaban firmadas por ahogados|entregar la última a alguien que pueda leerla
+2|8|beast|Diente de Estero,Remanso de Cal,Trinchera Aluvial|respirar por las grietas del dique|abrieron las compuertas mientras dormían los remeros|morder la mano que vuelva a tocar la esclusa
+2|4|ray|Hilo de Marea,Lirio de Fosa,Jardín Pelágico|injertar tallos en timones partidos|un rosal hundido aún florece sobre una cuna|plantar tierra firme donde nadie pueda cobrarla
+2|16|sentinel|Salmuera Bronce,Caldera Mareal,Navío de Herrumbre|dar cuerda a las boyas de cobre|los faros apagaron su luz cuando se llenó el puerto|hacer ruido para que el puerto recuerde
+2|7|orb|Baba de Estigia,Vidrio Séptico,Vigía del Desagüe|purgar cisternas bajo las cocinas|bebieron de su sangre durante el sitio|decidir por fin quién merece el antídoto
+2|11|moth|Polilla del Ancla,Enjambre de Barlovento,Velo de Sonda|tejer velas que nunca pidieran viento|quemaron los telares para quitarle el pan al muelle|coser un sudario para el recaudador
+2|17|ray|Perla sin Boca,Cantora de Quilla,Madre de las Mareas|traducir juramentos a la lengua de las orcas|las promesas de auxilio fueron la única carga que flotó|guardar silencio hasta que alguien pregunte por los muertos
+2|5|beast|Párpado Frío,Almadraba Blanca,Mar de los Espejos|contar respiraciones bajo la banquisa|alguien dejó de golpear desde abajo antes del amanecer|romper hielo cada mañana aunque nadie conteste
+2|3|orb|Perca de Latón,Fulgor Salobre,Fulgurante Abisal|encender ventanas con electricidad de tormenta|la mitad del barrio siguió encendida durante el entierro|cortar la corriente cuando lleguen a cobrar las luces
+4|7|tree|Raíz del Encalado,Viña de la Herida,Huerto del Degüello|podar la hiedra del hospital|los médicos vendieron las camas para comprar fertilizante|dar sombra al primero que venga sin monedas
+4|13|tree|Musgo Meridiano,Morral de Luto,Álamo de los Ausentes|esconder campanas en la corteza|nadie tocó a difuntos para que el censo quedara intacto|hacer sonar cada ausencia a la vez
+4|9|moth|Brizna de Tejado,Alisio de Esporas,Bosque Suspendido|llevar semillas sobre los incendios|solo germinaron las que cayeron en los juzgados|no dejar que derriben el último árbol público
+4|17|tree|Brote a Deshoras,Dalia sin Jardín,Rosal de las Llaves|cultivar flores para los presos sin visitas|los guardias eligieron qué cartas llegaban a los calabozos|aprender a abrir cerrojos desde fuera
+4|12|sentinel|Guijarro Verde,Terrón Paterno,Columna del Vivero|poner nombres a los árboles injertados|la primera tala se llevó los nombres de sus propias crías|grabar nombres en algo que envejezca mejor
+4|11|moth|Nudo de Polen,Larva de la Cantera,Avispero de Raíces|moler yeso para alimentar el nido|confundieron una reina con un saco de grano|mostrar sus alas al sol sin pedir permiso
+4|15|beast|Zarzo Nocturno,Carrizo Negro,Espinazo de la Umbría|buscar trufas bajo el patíbulo|aprendió a adivinar una sentencia por el ruido de las botas|sembrar plantas que vuelvan ilegible el camino
+4|8|tree|Alforja Verde,Brote de Catacumba,Bosque a Contramano|rescatar huertos enterrados por los caminos|los peajes llegaron antes que las semillas|volver comestible el suelo bajo el trono
+4|0|beast|Corteza Hueca,Brama del Mantillo,Toro de Vivero|tirar el arado tras la última bueyada|el surco que dejó la guerra no daba trigo|poner el hombro donde vuelva a haber una siembra
+1|12|sentinel|Ascuín de Alfar,Obrero de Hornalla,Arco de Escoria|durar una noche junto al horno comunal|el aceite para los candiles acabó en una fosa|cocerse su propia máscara para entrar en la ciudad
+1|15|beast|Garfa de Mecha,Cenizo del Estrado,Lomo de Carbón|quemar partes de guerra a escondidas|los nombres de quienes faltaban quedaron en el humo|aprender a decir esos nombres sin inhalar
+1|9|moth|Pavesa de Calado,Pluma Candente,Viento de Hoguera|sacar pañales de los patios en llamas|soltó un paquete que aún se movía|volver al tejado al que no pudo llegar
+1|16|sentinel|Bisel Rojo,Remache Ígneo,Forja de Hombros|remendar cuchillos de panadería|le pidieron herrar los patíbulos con el mismo metal|hacer un cuchillo que solo corte cuerda
+1|14|beast|Sierpe de Mecha,Lengua de la Caldera,Dragón del Horno Frío|custodiar los ladrillos antes de su cocción|los soldados pagaron con ladrillos de una casa quemada|devolver cada ladrillo a quien lo reclame
+1|13|orb|Ascua sin Testigo,Ánima del Fogón,Funeral de Carbón|mantener estufas en los cuartos vacíos|la chimenea seguía tibia tres días después del motín|conservar un fuego que no delate a nadie
+1|6|beast|Garra Esmaltada,Brazo de Pedernal,Puño de Alfarería|desarmar peleas entre aprendices|vieron la cicatriz y le pusieron precio a la paliza|elegir un adversario que sepa rendirse
+1|7|orb|Gota de Breña,Ardiente de Alquitrán,Bóveda Bituminosa|ahumar pieles para hacer botas|el hollín ennegreció la leche de toda una calle|dejar de vender botas a quienes marchan sobre esa calle
+1|3|ray|Chispa de Iglesia,Trueno de Candil,Hoguera de Tormenta|tender cables entre torres derruidas|oyó una plegaria dentro del transformador apagado|encontrar a quien reza donde nadie responde
+5|9|moth|Pluma Invernal,Ráfaga de Ventisca,Skal de las Cornisas|resguardar plumas para rellenar abrigos|la patrulla confiscó hasta las almohadas|descoser el abrigo que lleva un coronel
+5|14|beast|Colmillo de Hielo,Reptil de Morrena,Sierpe de los Neveros|dar calor a los huevos con piedras|una orden prohibió incubar en noches de tregua|comer la próxima orden antes de que se lea
+5|13|orb|Vaho del Atrio,Llama sin Calor,Duelo Boreal|cuidar ventanas de la morgue|las heladas escribieron apellidos del otro lado|dejar una ventana abierta aunque llegue la nieve
+5|16|sentinel|Cincel Boreal,Rodilla de Plomo,Verja del Glaciar|extraer herramientas del hielo|halló el martillo que su hermano juró haber devuelto|no permitir que se congelen nuevas coartadas
+5|12|sentinel|Rima de Pedernal,Menhir de Escarcha,Cantera Blanca|marcar refugios con piedras planas|señalaron un precipicio para desviar a los refugiados|borrar las marcas falsas una a una
+5|3|ray|Aguja de Bruma,Céfiro Polar,Relámpago Boreal|medir tormentas con hilos de cobre|el único aviso llegó escrito en un alambre ardiendo|dar el aviso con un segundo de ventaja
+5|15|beast|Uña de Ventana,Sombra de Abrigo,Hambre del Invierno|dormir en los huecos de una guarnición|las mantas llevaban el sello de un orfanato|llevar las mantas donde aún quede una litera
+5|17|orb|Copito de Marfil,Dama del Deshielo,Vigilia de Cristal|contar estrellas desde una zanja helada|un niño pidió una estrella y recibió una ración partida|aprender a repartir calor en partes iguales
+5|8|beast|Bajoescarcha,Arador de Morrena,Barranco Helado|cavar túneles para llevar carbón a las cocinas|derrumbaron la salida para cuadrar un inventario|cavar desde el otro extremo aunque se le rompan las uñas
+13|15|orb|Testigo Hueco,Custodio de Ecos,Procesión Rota|guardar un secreto dentro de una urna|la urna declaró ante un tribunal sin abogado|oír con calma a quien aún tema hablar
+13|7|orb|Eco de Arsénico,Limosna Venenosa,Sacristán Séptico|sacar nombres de los frascos de botica|un remedio salvó al alcalde y mató a la lavandera|cambiar las etiquetas cuando vuelvan a dosificar destinos
+13|10|ray|Tinte Póstumo,Guardasueños,Oráculo de la Cripta|recordar los sueños que otros pierden|el mismo verdugo durmió en la nuca de toda una villa|devolverle el sueño únicamente a quien siga despierto
+13|16|sentinel|Llave Tumular,Sepulturero de Cobre,Panteón Andante|pulir los números de una necrópolis|ningún muerto cabía en el registro oficial|hacer espacio para nombres y fechas completas
+13|17|moth|Mosca de Vela,Inquilina Pálida,Luto de Organza|leer cartas en funerales precipitados|una viuda supo por una carta que aún estaba viva|buscarle un domicilio a la gente declarada difunta
+13|9|moth|Revoleo de Mortaja,Humo de Campanario,Alas del Responso|llevar pañuelos a los balcones de duelo|una calle entera bajó los pañuelos antes del alba|preguntar quién les enseñó a bajar la mirada
+13|11|moth|Capullo de Vela,Oficio de Ceniza,Enjambre de Difuntos|comer cal de los nichos|le probaron la cal a la gente de un barrio|distinguir la cal de la harina antes de servir la mesa
+13|8|sentinel|Pozo de Medianoche,Tapia del Osario,Calle de los Sin Suelo|cuidar pozos sin brocal|el agua traía botones de camisa demasiado pequeños|tapar cada pozo antes de salir a buscar culpables
+13|0|beast|Sombra de Banco,Bestia del Retablo,Velo de Sigilo|dormir bajo los bancos de la iglesia|las homilías llamaban providencia al hambre|rodar los bancos sobre la entrada cuando lleguen los jueces
+11|7|moth|Zumbido de Brea,Ala de Belladona,Avispa del Entierro|vigilar tarros de polvo venenoso|las ratas del granero aprendieron a evitar solo la harina buena|picar al que vuelva a mezclar el veneno
+11|3|moth|Púa Eléctrica,Escarabajo de Bobina,Panal Galvánico|soldar circuitos con calor del cuerpo|los niños encontraron un generador en la mesa de un verdugo|dar luz a algo que no sea una celda
+11|16|sentinel|Capullo de Hojalata,Cáscara de Forja,Colmena de Acero|blindar el panal con tapas de olla|con metales de su primer invierno fundieron esposas|hacer que el metal vuelva a tener uso en la cocina
+11|17|moth|Abeja de Lacre,Tejedora de Sobres,Escribana del Panal|trasladar sellos entre juzgados|un decreto con su sello expulsó a la madre del nido|fundir cada sello que no lleve huella
+11|9|moth|Alita de Desván,Tarántula de Viento,Enjambre del Alisio|dibujar mapas en habitaciones abandonadas|los mapas tenían fronteras más viejas que la guerra|trazar la ruta alrededor de cada frontera
+11|12|sentinel|Escarabajo Lunar,Arista del Pedregal,Insecto del Monolito|recoger piedritas de las tumbas|alguien blanqueó todas las lápidas de una sola calle|poner una piedra al pie de cada casa despoblada
+11|10|orb|Grana del Sueño,Cigarra Sonámbula,Coro Entomante|sintonizar vibraciones en las paredes|las paredes repetían la lista de detenidos antes del pregón|avisar a la próxima persona antes de que la llamen
+11|15|moth|Mosquito sin Luna,Picadura Negra,Manto del Enjambre|hacer frío sobre la piel de los febriles|los alojamientos negaron cama a quienes picaban los mosquitos|seguir picando hasta que alguien abra todas las puertas
+11|4|tree|Larva de Estambre,Bordadora de Ramaje,Capilla de Quitina|remendar ramas que crujían en primavera|el último árbol se rompió por el peso de un cuerpo|cortar la cuerda antes de remendar la rama
+3|9|ray|Tajo de Cielo,Trueno de Tendal,Mástil Centelleante|enjugar ropa en tendederos de metal|un rayo mató a quien se quedó recogiendo la última camisa|hacer bajar los tendederos durante una tormenta
+3|16|sentinel|Perno Fulgente,Bisagra de Relé,Generador Errante|transportar alambre de casa en casa|los cables llevaron corriente primero a la cárcel|recablear la cárcel como si fuera una escuela
+3|10|orb|Chispa del Sueño,Bobina del Delirio,Trance Voltáico|despertar a quienes hablaban dormidos|la policía interrogó a uno sin despertarlo nunca|enseñar a reconocer el ruido de una pregunta falsa
+3|8|beast|Estática de Talud,Jabalí de Chispa,Clepsidra de Tormenta|tomar el pulso a los pararrayos|una descarga borró la hora de todas las muertes|reparar un reloj donde cualquiera pueda mirarlo
+3|0|orb|Voltio de Bolsillo,Hilo de Cobre,Batería Peregrina|prestar calor a cambio de compañía|la deuda acabó escrita en los abrigos de los niños|cortar cada prenda por donde empieza la cuenta
+3|6|beast|Golpe de Nube,Púgil Galvánico,Trueno a Puño Abierto|enseñar a golpear sacos de arena|el primer alumno aprendió a asestar golpes sin abrir la boca|poner un saco donde hoy hay una cara
+3|12|sentinel|Escoria Magnética,Monolito de Chispas,Falla Polar|atraer agujas perdidas en la cantera|una brújula arruinada los guio al tiro de un cañón|fabricar brújulas que indiquen refugios
+3|17|moth|Destello de Hilo,Aro de Luciérnaga,Luciérnaga del Levante|alumbrar mesas sin velas|le pidieron quedarse encendida para un fusilamiento|recordar a los suyos cómo apagar una luz
+3|14|ray|Alambre de Nube,Serpentina Eléctrica,Corona de Tormentas|conducir lluvia sobre los sembrados|dijeron que el campo seco era mérito del rey|hacer llover sobre quienes todavía planten
+7|8|beast|Hálito de Turba,Glándula de Arcilla,Fauce de Pantano|sacar remedios de la ciénaga|alguien dobló la dosis para cerrar el hospicio|dejar el nombre del culpable en cada vaso
+7|13|orb|Vaso de Hongos,Esponja de Fosa,Miasma de Losas|desinfectar suelos de funeraria|el verdugo pidió guantes para recoger los ataúdes|llegar a la siguiente casa antes que la funeraria
+7|15|beast|Diente de Bilis,Escupidor de Brebajes,Cólera del Vacío|preparar venenos contra plagas|los granos marcados acabaron en las cocinas pobres|exigir probar del plato en la mesa noble
+7|10|ray|Sangre de Tinta,Glosa Tóxica,Hipnosis de Acónito|anotar síntomas que nadie quería nombrar|quemaron el cuaderno por tratar de un potentado|aprender su historia de memoria
+7|17|moth|Púa de Perfume,Flor de Belladona,Botica de Seda|hervir aromas para las despedidas|las ventanas quedaron cerradas durante una peste|servir un aroma que solo se entienda con las ventanas abiertas
+7|12|sentinel|Cal Viva,Pared de Cinabrio,Tres Hornos de Mercurio|blanquear piedras para ocultar humedad|el agua envenenada subió por la pared del palacio|esperar a que alguien vea la marca por dentro
+7|16|sentinel|Cucharón Ácido,Espátula Séptica,Alambique de Duelo|destilar tinturas en barriles golpeados|el boticario borró el lote justo antes de morir|hacer que el lote tenga apellido
+7|9|ray|Pluma de Disolvente,Nube de Vitriolo,Tormenta Sulfurosa|hacer que la lluvia adelgazara el humo|el viento cambió mientras el mercado estaba lleno|prevenir al pueblo en la primera ráfaga
+7|6|beast|Nudillo de Látex,Luchador de Sarro,Verdugo Cáustico|enseñar a pelear con las manos envueltas|un árbitro mandó quitarse las vendas antes de tiempo|detener la pelea si nadie más va a hacerlo
+12|8|sentinel|Tiza Gris,Peñasco Forense,Acantilado del Censo|sellar túneles donde se guardaban víveres|el padrón contó las semillas y omitió a los hambrientos|abrir graneros incluso con la llave rota
+12|16|sentinel|Piedra de Viga,Columna de Taller,Puente Ferrado|repartir pesos para sostener el puente|la última reparación empezó debajo de un desfile|desviar al ejército aunque se atasque el paso
+8|14|beast|Nódulo de Greda,Serpiente Sísmica,Quiebracimientos|escarbar para encontrar caminos viejos|el terremoto destapó un túnel bajo la escuela|ver qué guardaron antes de jubilar a los maestros
+12|6|beast|Nudillo de Talco,Púgil de Arcilla,Espalda del Macizo|cargar piedras de una fábrica a otra|lo pesaron junto al cargamento para pagar menos|enterrar la báscula si intentan volver a usarla
+8|15|ray|Miga de Loess,Sierpe del Socavón,Terraplén Negro|escuchar desde abajo los bailes del palacio|debajo del salón seguían apilados los escombros del barrio|hacer que se oiga desde arriba lo que cruje
+12|9|ray|Canto de Cantera,Alud de Plumas,Alas del Filo|lanzar salvavidas desde una cantera|una orden exigió cortar las cuerdas del puente|echar una cuerda antes de volver a firmar
+8|6|beast|Agarrón de Barro,Brazo de Estrato,Luchador de Adobe|apilar adobes en tiempo de inundación|el ejército mandó esconder el barro de sus botas|poner adobe en la puerta por la que entre el ejército
+12|14|sentinel|Escama de Fosa,Garza de Dolomita,Dragón del Pedregal|atesorar fósiles que nadie podía vender|el museo cambió una huella antigua por una medalla|dar a los huesos un sitio en la plaza
+8|0|beast|Lomo de Barbecho,Arador de Loza,Bestia de Terrones|roturar la tierra para llevar harina|los hornos públicos cerraron el día de la cosecha|hacer que el primer pan se parta a la intemperie
+10|17|orb|Azogue de Beso,Oráculo de la Vigilia,Coro de Vidriera|desenredar promesas hechas en sueños|una novia despertó con la partida de defunción de su novio|preguntar qué sabía el testigo de su boda
+10|14|ray|Sílaba de Humo,Sierpe del Juicio,Verbo de la Hendidura|leer inscripciones que se mueven al cerrar los ojos|un epitafio cambió de nombre mientras lo copiaban|conservar al menos una copia del error
+15|6|beast|Puñal de Mimbre,Guardia del Candado,Maestro de la Zanja|entrenar vigilantes para cuidar huertos|el primer guardia pidió un huerto a cambio de vigilarlo|despedir con toda calma al último vigilante
+10|16|sentinel|Cerrojo de Sílice,Archivista de Hierro,Escriba de la Corona|guardar actas en una caja magnética|la caja abrió al escuchar una voz que llevaba años muerta|reconocer la firma incluso sin sello
+15|14|beast|Pactín de Noche,Serpiente de Escribanía,Caudal de Sombra|prestar fuego después del toque de queda|la ciudad celebró el fin de un incendio que nunca ardió|preguntar dónde enterraron las cerillas
+10|6|beast|Desvelo del Pulso,Mano de Vidrio,Artesano del Temblor|rehabilitar dedos rotos a golpes|encontró las mismas marcas en el alumno y en el maestro|enseñar a mano abierta la primera lección
+15|17|moth|Lacre de Luna,Pluma del Chantaje,Nocturna de Andamio|llevar secretos a quien los pagara|uno de sus sobres regresó con olor a casa|llevarse el siguiente secreto a la tumba
+10|9|ray|Pliegue de Carta,Presagio de Cornisa,Viento del Veredicto|repartir citaciones desde la torre judicial|el viento devolvió todas menos una|recoger la citación que fue entregada sin testigos
+15|16|sentinel|Funda de Tizne,Pomo de Calabozo,Guillotina sin Hoja|lubricar cerrojos para no despertar a los presos|silenciaron la ejecución con el mismo aceite|dejar crujiendo todas las bisagras
+16|6|sentinel|Clavo de Bodega,Coselete de Cadena,Baluarte del Puño|remendar chalecos de los cargadores|los chalecos se convirtieron en uniformes por decreto|devolver cada chaleco con su nombre por dentro
+17|9|moth|Rizo de Gasa,Vigía del Cendal,Manto del Alba|colgar vendas extendidas sobre el tejado|las vendas ondearon blancas sin que pararan los tiros|hacer que se vean al menos desde el campo vecino
+14|9|ray|Sierpe de Calima,Alas de la Cornisa,Fuste Dracónico|arrastrar carretas por pasos altos|la cuerda de seguridad llevaba un nudo falso|no vender cuerda a quien no sepa hacer un nudo
+6|17|beast|Puño de Seda,Retador de Cintas,Ronda del Juramento|poner nombre a los golpes de gimnasia|los aprendices eligieron ponerle a uno el nombre de un preso|aprender el golpe que abre la puerta
+9|16|ray|Hoja de Torno,Alcor de Acero,Planeador de la Fundición|contar grúas movidas por el viento|una grúa acostó su sombra sobre una fila de ataúdes|levantar esos féretros solo cuando haya testigos
+0|17|orb|Hilo de Infancia,Lámpara de Cuento,Casa de Jade|fabricar lámparas para acompañar el insomnio|una familia dejó una encendida como señal de retorno|recordar con precisión dónde estaba aquella casa
+14|6|beast|Muda del Lagar,Dragón de Vendas,Fauce del Torneo|preparar bastones para el camino|un torneo les quitó los bastones a los viejos|hacer que la primera ronda se pelee con esos bastones
+16|0|sentinel|Grapa de Aserrín,Escuadra de Metal,Bastión de Sobremesa|clavar tablas de andamio sobre los patios|los heridos cayeron porque el alquiler incluía menos clavos|contarlos de nuevo con los pies sobre las tablas
+9|0|moth|Ala en Blanco,Ave del Entarimado,Escuadrón de Papel|recoger dibujos tirados entre las tejas|un retrato infantil fue la única prueba del desalojo|guardar los dibujos dentro de una puerta que abra

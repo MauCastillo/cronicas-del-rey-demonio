@@ -1,0 +1,13 @@
+{
+  "name": "Ceniza.PlayMode",
+  "references": [
+    "Ceniza.Domain",
+    "Ceniza.Data",
+    "Ceniza.Presentation",
+    "UnityEngine.UI",
+    "Unity.TextMeshPro"
+  ],
+  "optionalUnityReferences": [
+    "TestAssemblies"
+  ]
+}

@@ -1,0 +1,97 @@
+name: Unity y Android
+on:
+  push:
+    branches: [main]
+    tags: [v*]
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  credentials:
+    runs-on: ubuntu-latest
+    outputs:
+      licensed: ${{ steps.check.outputs.licensed }}
+      signed: ${{ steps.check.outputs.signed }}
+    steps:
+      - id: check
+        env:
+          UNITY_LICENSE: ${{ secrets.UNITY_LICENSE }}
+          KEYSTORE: ${{ secrets.ANDROID_KEYSTORE_BASE64 }}
+          STORE_PASS: ${{ secrets.ANDROID_KEYSTORE_PASS }}
+          KEY_ALIAS: ${{ secrets.ANDROID_KEY_ALIAS }}
+          KEY_PASS: ${{ secrets.ANDROID_KEY_PASS }}
+        run: |
+          if [[ -n "$UNITY_LICENSE" ]]; then echo 'licensed=true' >> "$GITHUB_OUTPUT"; else echo "::notice::Configura UNITY_LICENSE para ejecutar Unity en GitHub Actions."; fi
+          if [[ -n "$KEYSTORE" && -n "$STORE_PASS" && -n "$KEY_ALIAS" && -n "$KEY_PASS" ]]; then echo 'signed=true' >> "$GITHUB_OUTPUT"; fi
+  tests:
+    needs: credentials
+    if: needs.credentials.outputs.licensed == 'true'
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      checks: write
+    strategy:
+      fail-fast: false
+      matrix:
+        mode: [EditMode, PlayMode]
+    steps:
+      - uses: actions/checkout@v6
+      - uses: game-ci/unity-test-runner@v4
+        env:
+          UNITY_LICENSE: ${{ secrets.UNITY_LICENSE }}
+        with:
+          unityVersion: 6000.6.10f1
+          customImage: unityci/editor:ubuntu-6000.6.10f1-base-4
+          testMode: ${{ matrix.mode }}
+          artifactsPath: Results
+          checkName: Unity ${{ matrix.mode }}
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: Unity-${{ matrix.mode }}
+          path: Results
+  android:
+    needs: [credentials, tests]
+    if: startsWith(github.ref, 'refs/tags/v') && needs.credentials.outputs.signed == 'true'
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          fetch-depth: 0
+      - id: version
+        shell: bash
+        run: echo "value=${GITHUB_REF_NAME#v}" >> "$GITHUB_OUTPUT"
+      - uses: game-ci/unity-builder@v4
+        env:
+          UNITY_LICENSE: ${{ secrets.UNITY_LICENSE }}
+        with:
+          unityVersion: 6000.6.10f1
+          customImage: unityci/editor:ubuntu-6000.6.10f1-android-4
+          targetPlatform: Android
+          androidExportType: androidPackage
+          androidKeystoreName: cronicas.p12
+          androidKeystoreBase64: ${{ secrets.ANDROID_KEYSTORE_BASE64 }}
+          androidKeystorePass: ${{ secrets.ANDROID_KEYSTORE_PASS }}
+          androidKeyaliasName: ${{ secrets.ANDROID_KEY_ALIAS }}
+          androidKeyaliasPass: ${{ secrets.ANDROID_KEY_PASS }}
+          buildsPath: build
+          buildName: Cronicas-del-Rey-Demonio
+          versioning: Custom
+          version: ${{ steps.version.outputs.value }}
+      - env:
+          GH_TOKEN: ${{ github.token }}
+          TAG: ${{ github.ref_name }}
+        run: |
+          actual=$(find build -name '*.apk' -type f -print -quit)
+          test -n "$actual"
+          mkdir -p release
+          cp "$actual" release/Cronicas-del-Rey-Demonio.apk
+          (cd release && sha256sum Cronicas-del-Rey-Demonio.apk > SHA256SUMS)
+          if gh release view "$TAG" >/dev/null 2>&1; then
+            gh release upload "$TAG" release/Cronicas-del-Rey-Demonio.apk release/SHA256SUMS
+          else
+            gh release create "$TAG" release/Cronicas-del-Rey-Demonio.apk release/SHA256SUMS --verify-tag --generate-notes
+          fi

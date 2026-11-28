@@ -1,0 +1,11 @@
+{
+  "name": "Ceniza.Editor",
+  "references": [
+    "Ceniza.Presentation",
+    "Unity.RenderPipelines.Universal.Runtime",
+    "Unity.TextMeshPro"
+  ],
+  "includePlatforms": [
+    "Editor"
+  ]
+}

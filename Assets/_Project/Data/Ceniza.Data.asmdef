@@ -1,0 +1,6 @@
+{
+  "name": "Ceniza.Data",
+  "references": [
+    "Ceniza.Domain"
+  ]
+}
